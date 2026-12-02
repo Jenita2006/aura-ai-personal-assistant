@@ -1,0 +1,6 @@
+{
+  "name": "AURA — AI Personal Assistant",
+  "description": "Intelligent personal assistant for managing tasks, reminders, productivity analytics, and contextual AI planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
